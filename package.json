@@ -1,0 +1,6 @@
+{
+  "name": "dayz-types-editor-v2",
+  "version": "1.0.0",
+  "description": "DayZ Types Editor V2",
+  "main": "main.js"
+}
